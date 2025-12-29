@@ -1,0 +1,30 @@
+:root {
+  --dashboard-bg: #f9fafb; /* User can change this from account settings */
+  --card-bg: #fff;
+  --card-shadow: 0px 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.overview-container {
+  background: var(--dashboard-bg);
+  
+  min-height: 100vh;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.section-card {
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 16px;
+  background-color:grey;
+  box-shadow: var(--card-shadow);
+  transition: .2s;
+  cursor: default; /* locked, cannot move */
+}
+
+.section-card:hover {
+  transform: translateY(-4px);
+}
+  
